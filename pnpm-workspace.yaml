@@ -1,0 +1,4 @@
+minimumReleaseAge: 0
+minimumReleaseAgeExclude:
+  - '@eve/self-improvement@0.1.2'
+  - eve@1.6.1

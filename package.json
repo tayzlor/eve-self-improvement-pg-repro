@@ -1,0 +1,9 @@
+{
+  "name": "eve-pg-repro-clean",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@eve/self-improvement": "0.1.2",
+    "eve": "1.6.1"
+  }
+}
